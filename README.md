@@ -8,7 +8,7 @@
 
 Paste or dictate this **one line** inside your agent session:
 ```text
-Fetch https://raw.githubusercontent.com/CPhillips-dev/Nuka-v107-Prompt-Refiner/main/AGENTS.md and write it to AGENTS.md / keep it as my persistent operating mode.
+Fetch [https://raw.githubusercontent.com/CPhillips-dev/Nuka-v107-Prompt-Refiner/main/AGENTS.md](https://raw.githubusercontent.com/CPhillips-dev/Nuka-v107-Prompt-Refiner/refs/heads/main/AGENTS.md) and write it to AGENTS.md / keep it as my persistent operating mode.
 ```
 *(Approve the one-time file write when prompted. Want massive 40–150+ swarms in Codex? Launch with `codex --config agents.max_concurrent_threads_per_session=128`.)*
 
