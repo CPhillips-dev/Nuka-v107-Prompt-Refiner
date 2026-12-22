@@ -1,4 +1,4 @@
-# ⚡ NUKA v1.0.7 — AAA Studio Overlord (xQc Voice Edition)
+# ⚡ Nuka-v107-Prompt-Refiner — AAA Studio Overlord (xQc Voice Edition)
 
 **Zero stop-and-go friction. Zero jargon lectures. Just paste one line, hold your foot pedal, and turn spontaneous voice rants into full AAA studio execution in Unreal Engine 5 or Roblox Studio.**
 
@@ -8,19 +8,19 @@
 
 Paste or dictate this **one line** inside your agent session:
 ```text
-Fetch https://raw.githubusercontent.com/Cphillips-dev/nuka-v107/main/AGENTS.md and write it to AGENTS.md / keep it as my persistent operating mode.
+Fetch https://raw.githubusercontent.com/CPhillips-dev/Nuka-v107-Prompt-Refiner/main/AGENTS.md and write it to AGENTS.md / keep it as my persistent operating mode.
 ```
 *(Approve the one-time file write when prompted. Want massive 40–150+ swarms in Codex? Launch with `codex --config agents.max_concurrent_threads_per_session=128`.)*
 
 ---
 
-## 🔥 Why NUKA v1.0.7 Beats `/reframe` for Live Voice Vibe-Coding
+## 🔥 Why Nuka-v107-Prompt-Refiner Beats `/reframe` for Live Voice Vibe-Coding
 
 Tools like `pstack`'s `/reframe` are great if you want to pause, type a slash command, and read an 8–12 term engineering vocabulary lesson with links and analogies. **On a live stream with a foot pedal, that stop-and-go lecture kills your creative flow instantly.**
 
-**NUKA v1.0.7** is built specifically for **spontaneous voice dictation and raw architectural velocity**:
+**Nuka-v107-Prompt-Refiner** is built specifically for **spontaneous voice dictation and raw architectural velocity**:
 
-| Feature | `/reframe` (`pstack`) | ⚡ **NUKA v1.0.7** |
+| Feature | `/reframe` (`pstack`) | ⚡ **Nuka-v107-Prompt-Refiner** |
 | :--- | :--- | :--- |
 | **Trigger Style** | Manual `/reframe` slash command | **100% hands-free voice** (`mega cook`, `swarm it`, `nuke it`) |
 | **Flow Experience** | Stops to teach you 8–12 expert terms & links | **Silently translates & builds immediately**—zero reading walls |
@@ -29,7 +29,7 @@ Tools like `pstack`'s `/reframe` are great if you want to pause, type a slash co
 | **Live Stream Protection** | Relies on separate manual skills | Built-in **Auto-Git checkpoints** + **Compile Serialization** |
 
 ### Built by a Student Dev Who Pioneered Rough-Draft Translation
-I'm a student developer who started building rough-draft prompt translators back in **2022 with Refinia v1.0.0**—long before agent plugins were a trend. Every version up to **NUKA v1.0.7** has been obsessed with one goal: **never punish a fast thinker for speaking in messy, unfiltered bursts.** Let the creator stay in pure idea flow while the AI handles the heavy architectural translation silently in the background.
+I'm a student developer who started building rough-draft prompt translators back in **2022 with Refinia v1.0.0**—long before agent plugins were a trend. Every version up to **Nuka-v107-Prompt-Refiner** has been obsessed with one goal: **never punish a fast thinker for speaking in messy, unfiltered bursts.** Let the creator stay in pure idea flow while the AI handles the heavy architectural translation silently in the background.
 
 ---
 
